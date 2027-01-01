@@ -1,0 +1,1 @@
+*{box-sizing:border-box}body{margin:0;font-family:Switzer,sans-serif}#left,#right{width:50%;height:100%;padding:1rem;position:fixed}#right{right:0;overflow-y:auto}.right>div{margin-bottom:.5rem}#editor{width:100%;height:100%}

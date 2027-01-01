@@ -1,7 +1,8 @@
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "vite-plus";
 
-const path = (filePath: string) => fileURLToPath(new URL(filePath, import.meta.url));
+const path = (filePath: string) =>
+  fileURLToPath(new URL(filePath, import.meta.url));
 
 export default defineConfig({
   root: path("./src"),
@@ -17,7 +18,7 @@ export default defineConfig({
     },
   },
   fmt: {
-    printWidth: 120,
+    printWidth: 80,
     ignorePatterns: ["dist/**", "pkg/**", "public/**"],
   },
 });
